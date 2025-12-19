@@ -1,0 +1,10 @@
+{
+  "name": "portfolio-root",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "powershell -NoProfile -Command \"Start-Process powershell -ArgumentList '-NoProfile','-Command','cd backend; npm run dev'; Start-Process powershell -ArgumentList '-NoProfile','-Command','cd frontend; npm run dev'\""
+  }
+}
+
+
